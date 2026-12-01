@@ -16,6 +16,8 @@
 👉 **不想编译代码？直接点击上方绿色大按钮（或右侧 [Releases](../../releases/latest)）即可下载安装包一键使用！**
 
 ---
+<img width="527" height="744" alt="image" src="https://github.com/user-attachments/assets/8ffe2d44-4bad-4a7a-9ce5-74f89a413591" /><img width="527" height="850" alt="image" src="https://github.com/user-attachments/assets/9c42426e-37e1-42ec-a4a3-ab78c933f2b1" />
+
 
 ## 🌟 核心功能特性
 
